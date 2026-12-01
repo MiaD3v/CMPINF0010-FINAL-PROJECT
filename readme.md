@@ -1,6 +1,7 @@
 # Best Neighborhood in Pittsburgh for Computer Science Students
 
 Team Name: Copyright Compliant Italian Plumbers
+
 Team Members: Mia Lessler (msl156@pitt.edu) and Aine Collins (amc836@pitt.edu)
 
 ## Datasets
